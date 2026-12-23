@@ -21,6 +21,8 @@ def check(line: str) -> None:
     assert line.startswith("I ") and " my " in line  # machine, first person
     for required in ("blue sock", "door seal", "40-degree wash", "mid-cycle"):
         assert required in line, required
+    # Punchline must land in the back half, per the judge brief.
+    assert line.index("knock first") > len(line) // 2
 
 
 def main() -> None:
